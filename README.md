@@ -89,6 +89,19 @@ NDWI layers were produced for both seasons to support the examination of water-r
 The study uses an approximate rectangular study area rather than an official wetland boundary. Seasonal composites represent the selected date ranges and should not be interpreted as continuous daily observations.
 
 The QGIS project may require the original source datasets and valid file paths to reproduce the complete workspace.
+## Visual Outputs
+
+### Seasonal Analysis
+
+![Gediz Analysis - 1](g2.PNG)
+
+![Gediz Analysis - 2](g3.PNG)
+
+![Gediz Analysis - 3](g4.PNG)
+
+### Final Map
+
+[View the full PDF report](Gediz_Seasonal_Analysis.pdf)
 
 ## Author
 
