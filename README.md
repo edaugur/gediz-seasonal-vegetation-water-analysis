@@ -108,3 +108,31 @@ The QGIS project may require the original source datasets and valid file paths t
 Eda Ugur
 
 GIS | Remote Sensing | Spatial Analysis
+---
+
+## 📂 Project Data and GIS Files
+
+The repository includes the following project outputs:
+
+| File | Description |
+|---|---|
+| `Gediz_NDVI_Spring.tif` | Spring 2025 NDVI raster |
+| `Gediz_NDVI_Summer.tif` | Summer 2025 NDVI raster |
+| `Gediz_NDWI_Spring.tif` | Spring 2025 NDWI raster |
+| `Gediz_NDWI_Summer.tif` | Summer 2025 NDWI raster |
+| `Gediz_NDVI_Seasonal_Difference.tif` | Seasonal NDVI difference raster |
+| `Gediz_Seasonal_Analysis.qgz` | QGIS project file |
+| `Gediz_OSM_Saltmarsh.gpkg` | Saltmarsh vector dataset |
+
+## 🛰️ Data and Methods
+
+- Satellite data: Sentinel-2 Surface Reflectance Harmonized
+- Platform: Google Earth Engine
+- GIS software: QGIS
+- Vegetation index: NDVI
+- Water index: NDWI
+- Analysis period: March–August 2025
+
+## 🎯 Project Objective
+
+To examine seasonal vegetation and water dynamics in the Gediz Delta using satellite imagery and geospatial analysis.
