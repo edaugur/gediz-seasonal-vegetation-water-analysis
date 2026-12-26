@@ -136,3 +136,13 @@ The repository includes the following project outputs:
 ## 🎯 Project Objective
 
 To examine seasonal vegetation and water dynamics in the Gediz Delta using satellite imagery and geospatial analysis.
+## 📌 Key Findings
+
+- Mean spring NDVI: 0.1983
+- Mean summer NDVI: 0.1556
+- Seasonal NDVI difference was calculated to examine vegetation changes between spring and summer.
+- NDWI was used to explore seasonal surface water patterns.
+
+## ⚠️ Limitations
+
+The study area is an approximate rectangular analysis window and does not represent an official Gediz Delta boundary. Results should be interpreted within this spatial and temporal scope.
